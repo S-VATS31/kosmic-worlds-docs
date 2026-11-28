@@ -29,9 +29,19 @@
   "navbar": {
     "primary": {
       "type": "button",
-      "label": "Contact ↗",
+      "label": "Contact",
       "href": "https://kosmicworlds.com/contact/"
     }
   },
-  "footer": {}
+  "footer": {},
+  "appearance": {
+    "default": "light",
+    "strict": true
+  },
+  "background": {
+    "color": {
+      "light": "#f7f7f3",
+      "dark": "#f7f7f3"
+    }
+  }
 }
