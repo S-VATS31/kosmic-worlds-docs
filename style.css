@@ -87,6 +87,8 @@ html, body, #root { background: #f7f7f3 !important; }
 #topbar-cta-button a > div { gap: 26px !important; }
 #topbar-cta-button a > div > svg { display: none !important; }
 #topbar-cta-button a > div > span::after { content: "↗"; margin-left: 26px; }
+#navbar nav[aria-label="Main"] { margin-right: 0 !important; }
+#navbar nav[aria-label="Main"] + div:empty, #navbar nav[aria-label="Main"] + div:has(> #theme-preference-menu-trigger) { display: none !important; }
 
 @media (min-width: 1600px) {
   #navbar > .max-w-8xl, .kw-container { width: min(1320px, calc(100% - 160px)); }
