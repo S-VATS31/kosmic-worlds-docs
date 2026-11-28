@@ -1,0 +1,46 @@
+/* Coming-soon homepage (index.mdx), ported from kosmic-worlds-v1-5-docs.html */
+.kw-coming-soon {
+  --kw-paper: #f7f7f3;
+  --kw-ink: #1c211e;
+  --kw-body: #5e645e;
+  --kw-rule: #dcded6;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 64px);
+  color: var(--kw-ink);
+  background: var(--kw-paper);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.dark .kw-coming-soon {
+  --kw-paper: #121513;
+  --kw-ink: #f7f7f3;
+  --kw-body: #a3a8a2;
+  --kw-rule: #2b302c;
+}
+.kw-coming-soon h1, .kw-coming-soon p { margin: 0; }
+.kw-container { width: min(1248px, calc(100% - 112px)); margin-inline: auto; }
+.kw-main { flex: 1; padding-block: clamp(64px, 11vw, 152px) 72px; }
+.kw-coming-soon h1 {
+  font-size: clamp(44px, 6vw, 80px);
+  line-height: 1.015;
+  font-weight: 450;
+  letter-spacing: -.064em;
+  color: var(--kw-ink);
+}
+.kw-intro {
+  max-width: 500px;
+  margin-block: 24px !important;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--kw-body);
+  text-wrap: pretty;
+}
+.kw-footer {
+  border-top: 1px solid var(--kw-rule);
+  padding-block: 26px 32px;
+  font-size: 11px;
+  color: var(--kw-body);
+}
+@media (max-width: 1100px) { .kw-container { width: calc(100% - 72px); } }
+@media (max-width: 760px) { .kw-container { width: calc(100% - 40px); } }
