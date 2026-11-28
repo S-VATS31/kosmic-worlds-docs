@@ -6,7 +6,8 @@
   --kw-rule: #dcded6;
   display: flex;
   flex-direction: column;
-  min-height: calc(100vh - 64px);
+  min-height: calc(100vh - 120px);
+  width: 100%;
   color: var(--kw-ink);
   background: var(--kw-paper);
   font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
